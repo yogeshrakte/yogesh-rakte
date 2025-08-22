@@ -1,0 +1,7 @@
+[03-Nov-2022 17:29:29 UTC] PHP Warning:  Undefined variable $name in /home1/digitwk4/kunalcanary.net/libs/php/send-email.php on line 15
+[04-Nov-2022 10:43:40 UTC] PHP Warning:  Undefined variable $name in /home1/digitwk4/kunalcanary.net/libs/php/send-email.php on line 15
+[04-Nov-2022 17:07:39 UTC] PHP Warning:  Undefined variable $name in /home1/digitwk4/kunalcanary.net/libs/php/send-email.php on line 15
+[05-Nov-2022 06:21:08 UTC] PHP Warning:  Undefined variable $name in /home1/digitwk4/kunalcanary.net/libs/php/send-email.php on line 15
+[10-Jan-2024 09:41:37 UTC] PHP Warning:  Undefined array key "message" in /home5/digital1/digitaltokri.co.in/demo/contactpage/libs/php/send-email.php on line 76
+[10-Jan-2024 09:52:42 UTC] PHP Warning:  Undefined array key "message" in /home5/digital1/digitaltokri.co.in/demo/contactpage/libs/php/send-email.php on line 76
+[11-Jan-2024 05:12:37 UTC] PHP Warning:  Undefined array key "message" in /home5/digital1/digitaltokri.co.in/demo/contactpage/libs/php/send-email.php on line 76

@@ -1,0 +1,27 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100vw;
+}
+.Hero {
+  background-image: linear-gradient(to right, #A96C21, #E85C43 );
+}
+.Hero p {
+  margin: 0px;
+}
+.about-coach {
+  color: #000;
+  text-align: center;
+  font-size: 3vw;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .about-coach {
+    font-size: 5.5vw;
+    margin-top: 10%;
+
+  }
+}
